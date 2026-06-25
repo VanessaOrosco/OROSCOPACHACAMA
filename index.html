@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VOPI CloudEdu Dashboard</title>
+
+<style>
+:root {
+    --primary: #0b3d91;
+    --bg: #f4f7fb;
+    --card: #ffffff;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    display: flex;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    background: var(--primary);
+    color: white;
+    position: fixed;
+    left: 0;
+    top: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.sidebar h2 {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    background: rgba(255,255,255,0.1);
+}
+
+.sidebar a:hover {
+    background: rgba(255,255,255,0.25);
+}
+
+/* MAIN */
+.main {
+    margin-left: 260px;
+    padding: 30px;
+    width: calc(100% - 260px);
+}
+
+/* SECTIONS */
+.section {
+    display: none;
+    background: var(--card);
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.section.active {
+    display: block;
+}
+
+/* HEADER INTERNO (EN CADA PESTAÑA) */
+.section-header {
+    text-align: center;
+    margin-bottom: 20px;
+    background: #2f2f2f;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* LOGO */
+.section-header img {
+    width: 120px;
+    margin-bottom: 10px;
+}
+
+/* TEXTO DEL ENCABEZADO */
+.section-header .title {
+    font-size: 14px;
+    font-weight: bold;
+    color: #1e90ff;
+    line-height: 1.4;
+}
+
+/* LAYOUT */
+.row {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.col {
+    flex: 1;
+}
+
+img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* BUTTONS */
+.button {
+    display: inline-block;
+    padding: 10px 15px;
+    background: #28a745;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+/* SECURITY BOX */
+.security-box {
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    background: #eef3ff;
+    border-left: 5px solid var(--primary);
+}
+</style>
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+    <h2>VOPI CloudEdu</h2>
+
+    <a onclick="showSection('home')">Home</a>
+    <a onclick="showSection('solution')">Our Solution</a>
+    <a onclick="showSection('grading')">Grading</a>
+    <a onclick="showSection('exams')">Online Exams</a>
+    <a onclick="showSection('communication')">Communication</a>
+    <a onclick="showSection('security')">Security</a>
+    <a onclick="showSection('admin')">Administrative Tasks</a>
+    <a onclick="showSection('proposal')">Final Proposal</a>
+</div>
+
+<div class="main">
+
+<!-- HOME -->
+<div id="home" class="section active">
+
+    <div class="section-header">
+        <img src="logo.jpg">
+        <div class="title">
+            Cloud-Based Education Platform <br>
+            VOPI CloudEdu Platform for Marine Academy of Science and Technology MAST <br>
+            Cloud Computing Environment & Security Solution <br>
+            Team: Orosco Vanessa & Pachacama Ivonne
+        </div>
+    </div>
+
+    <h1>Home</h1>
+
+    <p>VOPI CloudEdu Platform is a cloud-based educational system designed to digitalize the academic and administrative processes at the Marine Academy of Science and Technology (MAST). This software has as objective to transform traditional education into a modern, digital, and efficient environment. </p>
+
+    <img src="unopuntouno.jpg">
+
+     <p>VOPI Platform integrates cloud computing technologies to support academic management, communication, assessment, and administrative tasks within a single secure system. </p>
+
+    <p>The main goal of VOPI is to improve accessibility, efficiency, and collaboration among students, teachers, and administrators by enabling real-time access to educational resources from any device and location. In this sense, this step promotes a smarter school environment where technology enhances learning and simplifies institutional processes.</p>
+
+</div>
+
+<!-- SOLUTION -->
+<div id="solution" class="section">
+
+    <div class="section-header">
+        <img src="logo.jpg">
+        <div class="title">
+            Cloud-Based Education Platform <br>
+            VOPI CloudEdu Platform for Marine Academy of Science and Technology MAST <br>
+            Cloud Computing Environment & Security Solution <br>
+            Team: Orosco Vanessa & Pachacama Ivonne
+        </div>
+    </div>
+
+    <h1>Our Solution</h1>
+
+    <p>Our Cloud-Based Education Solution within the VOPI CloudEdu Platform offers a centralized and secure digital environment for managing all academic and administrative tasks carried out at Marine Academy of Science and Technology (MAST).</p>
+
+    <div class="row">
+        <div class="col"><img src="dospuntouno.jpg"></div>
+        <div class="col"><img src="dospuntodos.jpg"></div>
+    </div>
+
+    <p>VOPI solution is designed to optimize learning workflows by involving tools for grading, examinations, communication, and data management in a single cloud infrastructure. Moreover, the platform ensures scalability, flexibility, and secure data storage, making it suitable for modern educational institutions. </p>
+    <p>This solution enhances the quality of education by creating a more connected, efficient and technology-driven learning environment. </p>
+
+</div>
+
+<!-- GRADING -->
+<div id="grading" class="section">
+
+    <div class="section-header">
+        <img src="logo.jpg">
+        <div class="title">
+            Cloud-Based Education Platform <br>
+            VOPI CloudEdu Platform for Marine Academy of Science and Technology MAST <br>
+            Cloud Computing Environment & Security Solution <br>
+            Team: Orosco Vanessa & Pachacama Ivonne
+        </div>
+    </div>
+
+    <h1>Grading & Assessments</h1>
+
+    <p>The grading and Assessments module within the VOPI CloudEdu Platform is designed to manage continuous academic evaluation in a structured and transparent way. </p>
+
+    <div class="row">
+        <div class="col"><img src="trespuntouno.jpg"></div>
+        <div class="col"><img src="trespuntodos.jpg"></div>
+    </div>
+
+    <p>This module is focused to help teachers to record grades, track student progress, and evaluate academic performance according to different subjects and extracurricular activities. It supports different types of assessments such as learning activities, forums, projects, group activities, quizzes, evaluations, and participation scores, ensuring a complete evaluation of student learning.</p>
+
+    <div class="button-group">
+        <a href="https://docs.google.com/spreadsheets/d/1J7uzysG7HQp2eAKQRleAp07rQ72_Sg0q/edit?usp=sharing&ouid=104939946177553005282&rtpof=true&sd=true" class="button" target="_blank">View Student Performance Report</a>
+    </div>
+</div>
+
+<!-- EXAMS -->
+<div id="exams" class="section">
+
+    <div class="section-header">
+        <img src="logo.jpg">
+        <div class="title">
+            Cloud-Based Education Platform <br>
+            VOPI CloudEdu Platform for Marine Academy of Science and Technology MAST <br>
+            Cloud Computing Environment & Security Solution <br>
+            Team: Orosco Vanessa & Pachacama Ivonne
+        </div>
+    </div>
+
+    <h1>Online Exams</h1>
+
+    <p>The Online Exams & Evaluations Module of VOPI CloudEdu Platform provides a secure digital environment for exams, tests and formal assessment. In this sense, it enables teachers to design exams through cloud-based tools, ensuring accessibility and efficiency. The system supports automatic grading, providing structured evaluation for written responses. In this sense, security measures for avoiding cheating are implemented with the objective to ensure academic integrity and prevent cheating situations.</p>
+
+    <div class="row">
+        <div class="col"><img src="cuatropuntouno.jpg"></div>
+        <div class="col"><img src="cuatropuntodos.jpg"></div>
+    </div>
+
+    <p>Thus, students can complete learning activities through any device, making the process flexible and creating a modern environment. Overall, this module offers to increase efficiency, security and scalability in the educational process. </p>
+
+    <div class="button-group">
+      
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfqcTaW8SIdEu9tt42gfhTA5MRzrvH9DhkhG-GuJfmIW7qjRw/viewform?usp=dialog" class="button" target="_blank">Take a Sample Exam</a>
+    </div>
+</div>
+
+<!-- COMMUNICATION -->
+<div id="communication" class="section">
+
+    <div class="section-header">
+        <img src="logo.jpg">
+        <div class="title">
+            Cloud-Based Education Platform <br>
+            VOPI CloudEdu Platform for Marine Academy of Science and Technology MAST <br>
+            Cloud Computing Environment & Security Solution <br>
+            Team: Orosco Vanessa & Pachacama Ivonne
+        </div>
+    </div>
+
+    <h1>Communication</h1>
+
+    <p>This module allows users to share information, exchange messages, participate in virtual classrooms, and collaborate on academic activities from any location through internet access.</p>
+
+    <div class="row">
+        <div class="col"><img src="cincopuntouno.jpg"></div>
+        <div class="col"><img src="cincopuntodos.jpg"></div>
+    </div>
+
+    <p>In this space teachers can post announcements, distribute learning materials, share books, articles or important updates to students in real time.</p>
+    <p>Students can participate in forums, discussions, work on collaborative assignments and so on. Overall, this module of VOPI CloudEdu Platform promotes effective communication and collaboration, which helps to create a productive and interactive educational experience.</p>
+
+    <div class="button-group">
+        
+        <a href="https://drive.google.com/file/d/1-Yb-HXSGXVHR2N-XvSwzoQ7H8MgXdMIp/view?usp=sharing" class="button" target="_blank">Access Shared Resources</a>
+    </div>
+</div>
+
+<!-- SECURITY -->
+<div id="security" class="section">
+
+    <div class="section-header">
+        <img src="logo.jpg">
+        <div class="title">
+            Cloud-Based Education Platform <br>
+            VOPI CloudEdu Platform for Marine Academy of Science and Technology MAST <br>
+            Cloud Computing Environment & Security Solution <br>
+            Team: Orosco Vanessa & Pachacama Ivonne
+        </div>
+    </div>
+
+    <h1>Security & Trust</h1>
+       <p>Since educational institutions manage sensitive data such as student records, grades, examinations, and personal information, is essential to maintain a secure environment. In this sense, VOPI CloudEdu Platform follows the three fundamental principles such as:</p>
+
+    <div class="security-box">
+        <h3>Confidentiality</h3>
+        <p>This platform ensures that only authorized users can access sensitive information through authentication and control restrictions.</p>
+        <img src="seispuntouno.jpg">
+    </div>
+
+    <div class="security-box">
+        <h3>Integrity</h3>
+        <p>Data requires accurate, complete, and protected from unauthorized modifications. </p>
+        <img src="seispuntodos.jpg">
+    </div>
+
+    <div class="security-box">
+        <h3>Availability</h3>
+        <p>Information and services are accessible whenever students, teachers, and administrator need them. </p>
+        <img src="seispuntotres.jpg">
+    </div>
+
+    <div class="security-box">
+        <h3>Authentication</h3>
+        <p>Guarantees continuous access to educational services and resources. </p>
+        <img src="seispuntocuatro.jpg">
+    </div>
+
+    <div class="security-box">
+        <h3>Backup and Recovery</h3>
+        <p>Automatic cloud backups help prevent data loss and support disaster recovery.</p>
+        <img src="seispuntocinco.jpg">
+    </div>
+    
+    <p>This security VOPI CloudEdu Platform provides a safe, reliable, and trustworthy digital learning environment.</p>
+
+    <div class="button-group">
+        
+         <a href="https://drive.google.com/file/d/1E33RQ1faJzKFBKvVvb2ntFBkhynWL-Lc/view?usp=sharing " class="button" target="_blank">View Security Policy</a>
+        
+        <a href="https://drive.google.com/file/d/1xAd63HLo43ASnZHjUu1JcVH381mQ2izp/view?usp=sharing" class="button" target="_blank">Data Protection Guide</a>
+    </div>
+</div>
+
+<!-- ADMIN -->
+<div id="admin" class="section">
+
+    <div class="section-header">
+        <img src="logo.jpg">
+        <div class="title">
+            Cloud-Based Education Platform <br>
+            VOPI CloudEdu Platform for Marine Academy of Science and Technology MAST <br>
+            Cloud Computing Environment & Security Solution <br>
+            Team: Orosco Vanessa & Pachacama Ivonne
+        </div>
+    </div>
+
+    <h1>Administrative Tasks</h1>
+
+    <p>This VOPI CloudEdu Platform helps reduce paperwork, improve efficiency, and ensure that important records are stored in a centralized cloud environment. With VOPI the school can save time, changing automatic routine with productivity tasks, focusing on educational quality instead administrative tasks. </p>
+
+    <div class="row">
+        <div class="col"><img src="sietepuntouno.jpg"></div>
+
+    </div>
+
+    <div class="button-group">
+       
+
+        <a href="https://docs.google.com/spreadsheets/d/1Ps48AH3KhBzNzAdKcWXrh3yh_uAvyYXM/edit?usp=sharing&ouid=104939946177553005282&rtpof=true&sd=true " class="button" target="_blank">View Attendance Report</a>
+        <a href="https://drive.google.com/file/d/1_SIarUxwkn-G9PtDO3hCRXPSGZM0-YLD/view?usp=sharing" class="button" target="_blank">Access Digital Library</a>
+      
+    </div>
+</div>
+
+<!-- PROPOSAL -->
+<div id="proposal" class="section">
+
+    <div class="section-header">
+        <img src="logo.jpg">
+        <div class="title">
+            Cloud-Based Education Platform <br>
+            VOPI CloudEdu Platform for Marine Academy of Science and Technology MAST <br>
+            Cloud Computing Environment & Security Solution <br>
+            Team: Orosco Vanessa & Pachacama Ivonne
+        </div>
+    </div>
+
+    <h1>Final Proposal</h1>
+
+    <p>VOPI CloudEdu Platform is a comprehensive cloud-based solution designed to integrate academic management, online assessments, communication tools, administrative services and cloud security into a single platform. The implementation of this platform would improve collaboration among students, teachers, parents, and administrators while reducing paperwork and simplifying academic processes. </p>
+    <p>Through secure cloud technologies, the school can ensure reliable access to educational resources, protect sensitive information, and support meaningful learning anytime and anywhere. </p>
+    <p>Finally, we recommend the adoption of VOPI CloudEdu Platform as a strategic investment to enhance educational quality, operational efficiency, and digital innovation at VOPI CloudEdu Platform for Marine Academy of Science and Technology MAST.</p>
+    <p>TOGETHER, WE WILL BUILD A SMARTER, SAFER, AND MORE CONNECTED LEARNING ENVIRONMENT FOR FUTURE GENERATIONS. </p>
+
+ <div class="button-group">
+        
+        <a href="https://drive.google.com/file/d/18nyLQgsdp74Tf0h38ALz3kF2D7BnOKdm/view?usp=sharing " class="button" target="_blank">Request a Demo</a>
+    </div>
+
+    <img src="logo.jpg">
+
+
+
+</div>
+
+</div>
+
+<script>
+function showSection(id) {
+    document.querySelectorAll(".section").forEach(s => {
+        s.classList.remove("active");
+    });
+    document.getElementById(id).classList.add("active");
+}
+</script>
+
+</body>
+</html>
